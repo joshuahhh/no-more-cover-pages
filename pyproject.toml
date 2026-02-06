@@ -1,0 +1,17 @@
+[project]
+name = "no-more-cover-pages"
+version = "0.1.0"
+description = "Detect and remove service-added cover pages from Zotero PDFs"
+requires-python = ">=3.10"
+dependencies = [
+    "PyMuPDF>=1.24",
+    "send2trash>=1.8",
+    "tqdm>=4.60",
+]
+
+[project.scripts]
+no-more-cover-pages = "no_more_cover_pages:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

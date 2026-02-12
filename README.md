@@ -12,6 +12,8 @@ PRs welcome to add more (but provide examples for testing plz!).
 uvx no-more-cover-pages
 ```
 
+(You need [uv](https://docs.astral.sh/uv/getting-started/installation/).)
+
 This runs a **dry run** by default — it scans `~/Zotero/storage/`, reports what it finds, and opens an HTML preview with thumbnails of every first page it wants to remove. No files are modified.
 
 To actually remove the cover pages (originals are sent to system Trash):
